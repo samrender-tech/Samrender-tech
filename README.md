@@ -11,8 +11,9 @@ class Samrender:
     university = "Vellore Institute of Technology (VIT)"
     year       = "3rd Year · Computer Science"
     focus      = ["Generative AI", "Graph Neural Networks", "Network Security"]
-    languages  = ["Python (Advanced)", "C++", "Java", "SQL", "R", "MATLAB"]
-    frameworks = ["PyTorch"]
+    languages  = ["Python (Advanced)", "C", "C++", "Java", "SQL", "R", "MATLAB"]
+    frameworks = ["PyTorch", "FastAPI"]
+    databases  = ["PostgreSQL", "MySQL"]
     cloud      = ["Oracle Cloud (OCI)"]
     tools      = ["Linux", "Git", "SonarQube"]
     interests  = ["LLMs & RAG", "Anomaly Detection", "Intrusion Detection"]
@@ -25,14 +26,22 @@ class Samrender:
 
 **Languages**<br>
 ![Advanced Python](https://img.shields.io/badge/Advanced_Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)**AI / ML**<br>
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
+
+**AI / ML**<br>
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Graph Neural Networks](https://img.shields.io/badge/Graph_Neural_Networks-0E7490?style=for-the-badge)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-4D7C0F?style=for-the-badge)
+
+**Backend & Databases**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Cloud & Tools**<br>
 ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
