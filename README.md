@@ -1,68 +1,69 @@
 <img src="banner.svg" width="100%" alt="Samrender Singh Saini – CS Undergrad at VIT">
 
-📍 India | 🎓 CS Undergrad @ VIT | 🛡️ Building GraphGuard | ☁️ OCI GenAI Certified
+<p align="center">
+  <a href="https://github.com/samrender-tech">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=%24+training+GNNs+to+catch+network+intrusions...;%24+building+GenAI+apps+on+Oracle+Cloud...;%24+writing+systems+code+close+to+the+kernel...;%24+git+commit+-m+%22ship+it%22" alt="Typing animation">
+  </a>
+</p>
 
-![Profile views](https://komarev.com/ghpvc/?username=samrender-tech&style=flat-square&color=22d3ee&label=PROFILE+VIEWS)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=samrender-tech&style=flat-square&color=22d3ee&label=PROFILE+VIEWS" alt="Profile views">
+  <img src="https://img.shields.io/badge/status-open_to_internships-A3E635?style=flat-square" alt="Open to internships">
+  <img src="https://img.shields.io/badge/OCI-GenAI_Professional-F80000?style=flat-square&logo=oracle&logoColor=white" alt="OCI Generative AI Professional">
+</p>
 
-## ⚡ About Me
+## `$ neofetch`
 
-```python
-class Samrender:
-    university = "Vellore Institute of Technology (VIT)"
-    year       = "3rd Year · Computer Science"
-    focus      = ["Generative AI", "Graph Neural Networks", "Network Security"]
-    languages  = ["Python (Advanced)", "C", "C++", "Java", "SQL", "R", "MATLAB"]
-    frameworks = ["PyTorch", "FastAPI"]
-    databases  = ["PostgreSQL", "MySQL"]
-    cloud      = ["Oracle Cloud (OCI)"]
-    tools      = ["Linux", "Git", "SonarQube"]
-    interests  = ["LLMs & RAG", "Anomaly Detection", "Intrusion Detection"]
-
-    def now(self):
-        return "Building GraphGuard – GNN-based network intrusion detection"
+```yaml
+user:        samrender-tech
+name:        Samrender Singh Saini
+location:    India
+education:   B.Tech CSE @ Vellore Institute of Technology (3rd year)
+focus:       [Generative AI, Graph Neural Networks, Network Security]
+languages:   [Python, C, C++, Java, SQL, R, MATLAB]
+frameworks:  [PyTorch, FastAPI, React, Node.js]
+databases:   [PostgreSQL, MySQL]
+cloud:       Oracle Cloud Infrastructure (OCI GenAI Certified)
+tools:       [Linux, Git, Docker, GitHub Actions, SonarQube]
+interests:   [LLMs & RAG, Anomaly Detection, Intrusion Detection]
+uptime:      always learning
 ```
 
-## 🛠️ Tech Stack
+## `$ cat stack.txt`
 
-**Languages**<br>
-![Advanced Python](https://img.shields.io/badge/Advanced_Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,r,matlab,pytorch,fastapi,react,nodejs&theme=dark" alt="Languages and frameworks"><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,linux,bash,git,github,githubactions,vscode&theme=dark" alt="Databases and tools">
+</p>
 
-**AI / ML**<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 ![Graph Neural Networks](https://img.shields.io/badge/Graph_Neural_Networks-0E7490?style=for-the-badge)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-4D7C0F?style=for-the-badge)
 
-**Backend & Databases**<br>
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+## `$ ls ~/projects`
 
-**Cloud & Tools**<br>
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+| Project | What it does | Stack | Status |
+|---|---|---|---|
+| 🛡️ **GraphGuard** | Network intrusion detection with graph neural networks | `Python` `PyTorch` `GNN` | 🟡 in progress |
+| 📊 [**Code-Quality**](https://github.com/samrender-tech/Code-Quality) | Turns SonarQube analysis into grades, alerts, triage and quality trends | `React` `Node.js` `SonarQube` | 🟢 shipped |
 
-## 🚀 Things I have built
+## `$ git log --stats`
 
-- 🛡️ **GraphGuard** *(in progress)* - Network intrusion detection using graph neural networks &nbsp;`Python` `PyTorch` `GNN`
-- 📊 [Code-Quality](https://github.com/samrender-tech/Code-Quality) - Code quality dashboard powered by SonarQube &nbsp;`SonarQube`
-<!-- Add more: - 🔧 [Name](link) - One-line description `Tech` `Tech` -->
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=samrender-tech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=samrender-tech&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top languages">
+</p>
 
-## 📈 GitHub Stats
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=samrender-tech&theme=tokyonight&hide_border=true" alt="GitHub streak">
+</p>
 
-<img height="160" src="https://github-stats-extended.vercel.app/api?username=samrender-tech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats">
-<img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=samrender-tech&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top languages">
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=samrender-tech&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph">
+</p>
 
-<img src="https://streak-stats.demolab.com?user=samrender-tech&theme=tokyonight&hide_border=true" alt="GitHub streak">
-
-## 🤝 Connect With Me
+## `$ ping samrender`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samrender-singh)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samrender15@gmail.com)
