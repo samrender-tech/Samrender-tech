@@ -1,8 +1,8 @@
-<img src="banner.svg" width="100%" alt="Samrender Singh Saini – CS Undergrad at VIT">
+<img src="terminal-banner.svg" width="100%" alt="Samrender Singh Saini – CS Undergrad at VIT">
 
 <p align="center">
   <a href="https://github.com/samrender-tech">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=%24+training+GNNs+to+catch+network+intrusions...;%24+building+GenAI+apps+on+Oracle+Cloud...;%24+writing+systems+code+close+to+the+kernel...;%24+git+commit+-m+%22ship+it%22" alt="Typing animation">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=900&height=40&lines=%24+training+GNNs+to+detect+intrusions...;%24+building+GenAI+apps+on+OCI...;%24+writing+systems+code+in+C...;%24+git+commit+-m+%22ship+it%22" alt="Typing animation">
   </a>
 </p>
 
@@ -57,10 +57,6 @@ uptime:      always learning
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=samrender-tech&theme=tokyonight&hide_border=true" alt="GitHub streak">
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=samrender-tech&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph">
 </p>
 
 ## `$ ping samrender`
